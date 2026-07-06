@@ -1,12 +1,11 @@
 # student-grade-calculator-python
-## description
-A beginner python project
-it calculate student grades based on marks using loops and conditional statements
+## Description
+A beginner python project that calculate student grades based on marks using loops and conditional statements
 
 ## Features
  - Accept multiple students
- - calculate total marks
- - assign grades(A,B,C,D)
+ - Calculate total marks
+ - Assign grades(A,B,C,D)
 ## Technologies Used
  - Python
 ## Author
